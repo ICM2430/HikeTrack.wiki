@@ -19,7 +19,7 @@ En este apartado encontrarás toda la información relevante del proyecto **Hike
 <table>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/13a37fdc-08dc-480e-83ff-9606e129187e" alt="DDRG" width="150"></td>
-    <td>Dejar mini-biografía a gusto personal</td>
+    <td>Estudiante de 6.º semestre de Ingeniería de Sistemas y 1.º semestre de Ciencia de Datos apasionado por los sistemas de información geográfica y las imágenes satelitales</td>
   </tr>
 </table>
 
