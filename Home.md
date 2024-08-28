@@ -5,10 +5,9 @@ En este apartado encontrarás toda la información relevante del proyecto **Hike
 ## Integrantes del grupo:
          
 **María de los ángeles De La Rosa Ortiz**
-
 <table>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/87420821-e433-42fa-967a-6ce95b865fb3" alt="MDLA" width="180" height="250"></td>
+    <td><img src="https://github.com/user-attachments/assets/87420821-e433-42fa-967a-6ce95b865fb3" alt="MDLA" width="180" height="180"></td>
     <td>Soy maria declos angeles, estudiante de ingeniería de sistemas e ingeniería industrial.Tengo interés en el diseño y en este proyecto me he encargado de diseñar la aplicación</td>
   </tr>
 </table>
