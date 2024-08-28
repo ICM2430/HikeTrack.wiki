@@ -9,7 +9,7 @@ En este apartado encontrarás toda la información relevante del proyecto **Hike
 <table>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/87420821-e433-42fa-967a-6ce95b865fb3" alt="MDLA" width="130" height="200"></td>
-    <td>Dejar mini-biografía a gusto personal</td>
+    <td>Soy maria declos angeles, estudiante de ingeniería de sistemas e ingeniería industrial. Ademas de todo lo que tiene que ver con ingeniería, tengo interés en el diseño y en este proyecto me he encargado de diseñar la aplicación</td>
   </tr>
 </table>
 
