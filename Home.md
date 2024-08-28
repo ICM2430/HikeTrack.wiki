@@ -1,18 +1,67 @@
 # Bienvenido a la wiki de HikeTrack!
 
-##  Nombre del grupo: CodeKnights
-
-## **Nombre del proyecto:** HikeTrack
+En este apartado encontrarás toda la información relevante del proyecto **HikeTrack** desarrollado por el equipo **CodeKnights**. Aquí podrás conocer a los miembros que darán forma a esta iniciativa, así como también detalles del apartado técnico como historias de usuario, diagramas de clases y un prototipo de la aplicación.
 
 ## Integrantes del grupo:
          
-       * Maria de los angeles De La Rosa Ortiz
-            ![](images/MDLA.jpeg)
- 
-       * David Ricardo Gutierrez González
+**María de los ángeles De La Rosa Ortiz**
 
-       * Diego Alejandro Jara Rojas
-       * Juan Felipe González Quintero
-       * Fabio Triana
+<table>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/87420821-e433-42fa-967a-6ce95b865fb3" alt="MDLA" width="150"></td>
+    <td>Dejar mini-biografía a gusto personal</td>
+  </tr>
+</table>
+
+***
+
+**David Ricardo Gutiérrez González**
+<table>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/13a37fdc-08dc-480e-83ff-9606e129187e" alt="DDRG" width="150"></td>
+    <td>Dejar mini-biografía a gusto personal</td>
+  </tr>
+</table>
+
+***
+
+**Diego Alejandro Jara Rojas**
+<table>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/40ea936b-b6b5-4c09-ae74-eb68d327226b" alt="DAJR" width="150"></td>
+    <td>Dejar mini-biografía a gusto personal</td>
+  </tr>
+</table>
+
+***
+
+**Juan Felipe González Quintero**
+<table>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/9aa13ad4-9e69-4c89-8348-9d4643504a21" alt="JFGQ" width="150"></td>
+    <td>Tiene 19 años de edad y nació en Bogotá. Es estudiante de Ingeniería de sistemas. Intereses: Libros de ciencia ficción, películas, series y videojuegos</td>
+  </tr>
+</table>
+
+***
+
+**Fabio Andrés Triana Rodriguez**
+<table>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/e2275269-f35f-4b0f-85a3-fe770c259b55" alt="FATR" width="150"></td>
+    <td>Tiene 19 años de edad y nació en Barbosa, Santander. Es estudiante de Ingeniería de Sistemas y su mayor afición son los videojuegos</td>
+  </tr>
+</table>
+
+***
+
+# Entregables
+
+## Historias de Usuario
+
+## Diagrama de clases inicial
+
+## Prototipo de la aplicación
+
+
     
-
