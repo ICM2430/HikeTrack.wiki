@@ -8,7 +8,7 @@ En este apartado encontrarás toda la información relevante del proyecto **Hike
 
 <table>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/87420821-e433-42fa-967a-6ce95b865fb3" alt="MDLA" width="130" height="180"></td>
+    <td><img src="https://github.com/user-attachments/assets/87420821-e433-42fa-967a-6ce95b865fb3" alt="MDLA" width="130" height="200"></td>
     <td>Dejar mini-biografía a gusto personal</td>
   </tr>
 </table>
