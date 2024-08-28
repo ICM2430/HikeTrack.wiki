@@ -28,7 +28,7 @@ En este apartado encontrarás toda la información relevante del proyecto **Hike
 **Diego Alejandro Jara Rojas**
 <table>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/40ea936b-b6b5-4c09-ae74-eb68d327226b" alt="DAJR" width="110" height="180"></td>
+    <td><img src="https://github.com/user-attachments/assets/40ea936b-b6b5-4c09-ae74-eb68d327226b" alt="DAJR" width="130" height="180"></td>
     <td>Tiene 21 años y nació en la ciudad de Bogotá. Es estudiante de ingeniería de sistemas. Le interesa bastante viajar, los videojuegos y las series</td>
   </tr>
 </table>
