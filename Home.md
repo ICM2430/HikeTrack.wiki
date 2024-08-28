@@ -59,6 +59,26 @@ En este apartado encontrarás toda la información relevante del proyecto **Hike
 
 ## Historias de Usuario
 
+1. **Como usuario quiero ver en el mapa el recorrido que estoy realizando** para así saber dónde me encuentro, la distancia que me falta por recorrer y saber a dónde tengo que seguir.
+
+2. **Quiero unirme a retos semanales de kilómetros y metas físicas** para mantenerme motivado y competir amigablemente con la comunidad.
+
+3. **Quiero ver estadísticas detalladas y el mapa de mis recorridos** para analizar mi rendimiento, visualizar el trayecto, y comparar con recorridos anteriores y de otros usuarios.
+
+4. **Quiero que la pantalla de la aplicación se ajuste automáticamente a la luz ambiente** y ofrezca modos claro y oscuro para una visualización óptima en cualquier condición.
+
+5. **Quiero un botón de emergencia que llame automáticamente a mi contacto** y envíe un mensaje con mi ubicación.
+
+6. **Quiero ver la ubicación en tiempo real de mis amigos** en el mapa de la aplicación para seguir sus rutas.
+
+7. **Como usuario quiero visualizar rutas de senderismo populares alrededor de mi área** para conocer senderos que otros usuarios encuentran agradables o interesantes.
+
+8. **Como usuario quiero calificar los recorridos que realizo** y usar esta calificación para recomendar rutas a otros usuarios de la aplicación.
+
+9. **Como usuario quiero poder hacer publicaciones con foto y texto** de las experiencias que tengo usando la aplicación para compartir e interactuar con otros usuarios.
+
+10. **Como usuario quiero contar con una función de chat** que me permita comunicarme en tiempo real con mis amigos.
+
 ## Diagrama de clases inicial
 
 <img src= "https://github.com/user-attachments/assets/f1490517-6281-45d0-983a-7247dd561fcb">
