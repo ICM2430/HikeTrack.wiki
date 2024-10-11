@@ -44,16 +44,6 @@ En este apartado encontrarás toda la información relevante del proyecto **Hike
 
 ***
 
-**Fabio Andrés Triana Rodriguez**
-<table>
-  <tr>
-    <td><img src="https://github.com/user-attachments/assets/e2275269-f35f-4b0f-85a3-fe770c259b55" alt="FATR" width="150"></td>
-    <td>Tiene 19 años de edad y nació en Barbosa, Santander. Es estudiante de Ingeniería de Sistemas y su mayor afición son los videojuegos</td>
-  </tr>
-</table>
-
-***
-
 # Entregables
 
 ## Historias de Usuario
