@@ -72,7 +72,6 @@ En este apartado encontrarás toda la información relevante del proyecto **Hike
 
 <img src= "https://github.com/user-attachments/assets/f1490517-6281-45d0-983a-7247dd561fcb">
 
-
 ## Prototipo de la aplicación
 
 <img src= "https://github.com/user-attachments/assets/7bda0da7-28db-4083-8100-171013932f79">
