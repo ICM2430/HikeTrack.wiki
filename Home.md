@@ -74,28 +74,29 @@ En este apartado encontrarás toda la información relevante del proyecto **Hike
 
 ## Prototipo de la aplicación
 
-<img src="https://github.com/ICM2430/HikeTrack/blob/cc575cd4402548ea155551d339d47c2f3dd58894/wiki_images/Bu%CC%81squeda.png" width="200">
-<img src="https://github.com/ICM2430/HikeTrack/blob/cc575cd4402548ea155551d339d47c2f3dd58894/wiki_images/Chat.png" width="200">
-<img src="https://github.com/ICM2430/HikeTrack/blob/cc575cd4402548ea155551d339d47c2f3dd58894/wiki_images/Configuraciones%20-%20Cuenta.png" width="200">
-<img src="https://github.com/ICM2430/HikeTrack/blob/cc575cd4402548ea155551d339d47c2f3dd58894/wiki_images/Configuraciones.png" width="200">
-<img src="https://github.com/ICM2430/HikeTrack/blob/cc575cd4402548ea155551d339d47c2f3dd58894/wiki_images/Conversaciones.png" width="200">
-<img src="https://github.com/ICM2430/HikeTrack/blob/cc575cd4402548ea155551d339d47c2f3dd58894/wiki_images/Crear%20recorrido.png" width="200">
-<img src="https://github.com/ICM2430/HikeTrack/blob/cc575cd4402548ea155551d339d47c2f3dd58894/wiki_images/Guardar%20nuevo%20recorrido.png" width="200">
-<img src="https://github.com/ICM2430/HikeTrack/blob/cc575cd4402548ea155551d339d47c2f3dd58894/wiki_images/Iniciar%20Sesion.png" width="200">
-<img src="https://github.com/ICM2430/HikeTrack/blob/cc575cd4402548ea155551d339d47c2f3dd58894/wiki_images/Iniciar%20recorrido.png" width="200">
-<img src="https://github.com/ICM2430/HikeTrack/blob/cc575cd4402548ea155551d339d47c2f3dd58894/wiki_images/Inicio.png" width="200">
-<img src="https://github.com/ICM2430/HikeTrack/blob/cc575cd4402548ea155551d339d47c2f3dd58894/wiki_images/Mapa%20-%20Emergencia%202.png" width="200">
-<img src="https://github.com/ICM2430/HikeTrack/blob/13aafde86d01b7d17858bc664f33477c48f87e40/wiki_images/Mapa%20-%20Finalizar%20Recorrido.png" width="200">
-<img src="https://github.com/ICM2430/HikeTrack/blob/13aafde86d01b7d17858bc664f33477c48f87e40/wiki_images/Mapa%20-%20Realizar%20recorrido.png" width="200">
-<img src="https://github.com/ICM2430/HikeTrack/blob/13aafde86d01b7d17858bc664f33477c48f87e40/wiki_images/Nuevo%20Reto.png" width="200">
-<img src="https://github.com/ICM2430/HikeTrack/blob/13aafde86d01b7d17858bc664f33477c48f87e40/wiki_images/Pantalla%20inicial.png" width="200">
-<img src="https://github.com/ICM2430/HikeTrack/blob/13aafde86d01b7d17858bc664f33477c48f87e40/wiki_images/Perfil%20-%20Estadisticas.png" width="200">
-<img src="https://github.com/ICM2430/HikeTrack/blob/13aafde86d01b7d17858bc664f33477c48f87e40/wiki_images/Perfil%20-%20Publicacio%CC%81n.png" width="200">
-<img src="https://github.com/ICM2430/HikeTrack/blob/13aafde86d01b7d17858bc664f33477c48f87e40/wiki_images/Perfil%20de%20otra%20persona.png" width="200">
-<img src="https://github.com/ICM2430/HikeTrack/blob/13aafde86d01b7d17858bc664f33477c48f87e40/wiki_images/Publicar.png" width="200">
-<img src="https://github.com/ICM2430/HikeTrack/blob/13aafde86d01b7d17858bc664f33477c48f87e40/wiki_images/Recorridos.png" width="200">
-<img src="https://github.com/ICM2430/HikeTrack/blob/13aafde86d01b7d17858bc664f33477c48f87e40/wiki_images/Registarando%20recorrido.png" width="200">
-<img src="https://github.com/ICM2430/HikeTrack/blob/13aafde86d01b7d17858bc664f33477c48f87e40/wiki_images/Registarse.png" width="200">
-<img src="https://github.com/ICM2430/HikeTrack/blob/13aafde86d01b7d17858bc664f33477c48f87e40/wiki_images/Retos%20-%20Disponibles.png" width="200">
-<img src="https://github.com/ICM2430/HikeTrack/blob/13aafde86d01b7d17858bc664f33477c48f87e40/wiki_images/Retos%20-%20En%20curso.png" width="200">
+<img src="https://github.com/ICM2430/HikeTrack/blob/cc575cd4402548ea155551d339d47c2f3dd58894/wiki_images/Bu%CC%81squeda.png" width="300">
+<img src="https://github.com/ICM2430/HikeTrack/blob/cc575cd4402548ea155551d339d47c2f3dd58894/wiki_images/Chat.png" width="300">
+<img src="https://github.com/ICM2430/HikeTrack/blob/cc575cd4402548ea155551d339d47c2f3dd58894/wiki_images/Configuraciones%20-%20Cuenta.png" width="300">
+<img src="https://github.com/ICM2430/HikeTrack/blob/cc575cd4402548ea155551d339d47c2f3dd58894/wiki_images/Configuraciones.png" width="300">
+<img src="https://github.com/ICM2430/HikeTrack/blob/cc575cd4402548ea155551d339d47c2f3dd58894/wiki_images/Conversaciones.png" width="300">
+<img src="https://github.com/ICM2430/HikeTrack/blob/cc575cd4402548ea155551d339d47c2f3dd58894/wiki_images/Crear%20recorrido.png" width="300">
+<img src="https://github.com/ICM2430/HikeTrack/blob/cc575cd4402548ea155551d339d47c2f3dd58894/wiki_images/Guardar%20nuevo%20recorrido.png" width="300">
+<img src="https://github.com/ICM2430/HikeTrack/blob/cc575cd4402548ea155551d339d47c2f3dd58894/wiki_images/Iniciar%20Sesion.png" width="300">
+<img src="https://github.com/ICM2430/HikeTrack/blob/cc575cd4402548ea155551d339d47c2f3dd58894/wiki_images/Iniciar%20recorrido.png" width="300">
+<img src="https://github.com/ICM2430/HikeTrack/blob/cc575cd4402548ea155551d339d47c2f3dd58894/wiki_images/Inicio.png" width="300">
+<img src="https://github.com/ICM2430/HikeTrack/blob/cc575cd4402548ea155551d339d47c2f3dd58894/wiki_images/Mapa%20-%20Emergencia%202.png" width="300">
+<img src="https://github.com/ICM2430/HikeTrack/blob/13aafde86d01b7d17858bc664f33477c48f87e40/wiki_images/Mapa%20-%20Finalizar%20Recorrido.png" width="300">
+<img src="https://github.com/ICM2430/HikeTrack/blob/13aafde86d01b7d17858bc664f33477c48f87e40/wiki_images/Mapa%20-%20Realizar%20recorrido.png" width="300">
+<img src="https://github.com/ICM2430/HikeTrack/blob/13aafde86d01b7d17858bc664f33477c48f87e40/wiki_images/Nuevo%20Reto.png" width="300">
+<img src="https://github.com/ICM2430/HikeTrack/blob/13aafde86d01b7d17858bc664f33477c48f87e40/wiki_images/Pantalla%20inicial.png" width="300">
+<img src="https://github.com/ICM2430/HikeTrack/blob/13aafde86d01b7d17858bc664f33477c48f87e40/wiki_images/Perfil%20-%20Estadisticas.png" width="300">
+<img src="https://github.com/ICM2430/HikeTrack/blob/13aafde86d01b7d17858bc664f33477c48f87e40/wiki_images/Perfil%20-%20Publicacio%CC%81n.png" width="300">
+<img src="https://github.com/ICM2430/HikeTrack/blob/13aafde86d01b7d17858bc664f33477c48f87e40/wiki_images/Perfil%20de%20otra%20persona.png" width="300">
+<img src="https://github.com/ICM2430/HikeTrack/blob/13aafde86d01b7d17858bc664f33477c48f87e40/wiki_images/Publicar.png" width="300">
+<img src="https://github.com/ICM2430/HikeTrack/blob/13aafde86d01b7d17858bc664f33477c48f87e40/wiki_images/Recorridos.png" width="300">
+<img src="https://github.com/ICM2430/HikeTrack/blob/13aafde86d01b7d17858bc664f33477c48f87e40/wiki_images/Registarando%20recorrido.png" width="300">
+<img src="https://github.com/ICM2430/HikeTrack/blob/13aafde86d01b7d17858bc664f33477c48f87e40/wiki_images/Registarse.png" width="300">
+<img src="https://github.com/ICM2430/HikeTrack/blob/13aafde86d01b7d17858bc664f33477c48f87e40/wiki_images/Retos%20-%20Disponibles.png" width="300">
+<img src="https://github.com/ICM2430/HikeTrack/blob/13aafde86d01b7d17858bc664f33477c48f87e40/wiki_images/Retos%20-%20En%20curso.png" width="300">
+
 
