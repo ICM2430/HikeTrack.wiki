@@ -48,25 +48,25 @@ En este apartado encontrarás toda la información relevante del proyecto **Hike
 
 ## Historias de Usuario
 
-1. **Como usuario, quiero ver en un mapa el recorrido que estoy realizando, para saber mi ubicación actual, la distancia que me falta por recorrer y la ruta que debo seguir para llegar a mi destino.
+1. Como usuario, quiero ver en un mapa el recorrido que estoy realizando, para saber mi ubicación actual, la distancia que me falta por recorrer y la ruta que debo seguir para llegar a mi destino.
 
-2. **Como senderista, quiero participar en retos semanales para desafiarme a mí mismo y medir mis avances en comparación con los demás.
+2. Como senderista, quiero participar en retos semanales para desafiarme a mí mismo y medir mis avances en comparación con los demás.
 
-3. **Como usuario, quiero ver las estadísticas de mis recorridos para medir mi rendimiento físico, detectar áreas de mejora y reconocer mis avances.
+3. Como usuario, quiero ver las estadísticas de mis recorridos para medir mi rendimiento físico, detectar áreas de mejora y reconocer mis avances.
 
-4. **Como usuario, quiero que la pantalla de mi celular se ajuste a la luminosidad del ambiente para mejorar la experiencia visual y reducir la fatiga ocular.
+4. Como usuario, quiero que la pantalla de mi celular se ajuste a la luminosidad del ambiente para mejorar la experiencia visual y reducir la fatiga ocular.
 
-5. **Como usuario, quiero un botón de emergencia que envíe mi ubicación a un contacto para notificarlo en caso de una emergencia.
+5. Como usuario, quiero un botón de emergencia que envíe mi ubicación a un contacto para notificarlo en caso de una emergencia.
 
-6. **Como usuario, quiero conocer la ubicación en tiempo real de mis amigos dentro de un mapa, para encontrarlos de una manera mas eficiente.
+6. Como usuario, quiero conocer la ubicación en tiempo real de mis amigos dentro de un mapa, para encontrarlos de una manera mas eficiente.
 
-7. **Como usuario, quiero ver las rutas de senderismo que hay cerca de mi casa para conocer recorridos cercanos y motivarme a realizarlos.
+7. Como usuario, quiero ver las rutas de senderismo que hay cerca de mi casa para conocer recorridos cercanos y motivarme a realizarlos.
 
-8. **Como usuario, quiero calificar los recorridos que realizo para compartir mis experiencias y recomendar a los demás las mejores rutas.
+8. Como usuario, quiero calificar los recorridos que realizo para compartir mis experiencias y recomendar a los demás las mejores rutas.
 
-9. **Como usuario, quiero publicar fotos de mis caminatas para documentar mis recorridos y compartir con mis seguidores mis rutas preferidas.
+9. Como usuario, quiero publicar fotos de mis caminatas para documentar mis recorridos y compartir con mis seguidores mis rutas preferidas.
 
-10. **Como usuario quiero tener un chat con cada uno de mis amigos para coordinar recorridos y compartir nuestras experiencias.
+10. Como usuario quiero tener un chat con cada uno de mis amigos para coordinar recorridos y compartir nuestras experiencias.
 
 ## Diagrama de clases inicial
 
