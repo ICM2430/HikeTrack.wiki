@@ -54,15 +54,15 @@ En este apartado encontrarás toda la información relevante del proyecto **Hike
 
 3. Como usuario, quiero ver las estadísticas de mis recorridos para medir mi rendimiento físico, detectar áreas de mejora y reconocer mis avances.
 
-4. Como usuario, quiero que la pantalla de mi celular se ajuste a la luminosidad del ambiente para mejorar la experiencia visual y reducir la fatiga ocular.
+4. Como usuario, quiero registrar la cantidad de pasos que doy durante  un recorrido, para monitorear mi progreso y mantener un registro de mi actividad física.
 
 5. Como usuario, quiero un botón de emergencia que envíe mi ubicación a un contacto para notificarlo en caso de una emergencia.
 
 6. Como usuario, quiero conocer la ubicación en tiempo real de mis amigos dentro de un mapa, para encontrarlos de una manera mas eficiente.
 
-7. Como usuario, quiero ver las rutas de senderismo que hay cerca de mi casa para conocer recorridos cercanos y motivarme a realizarlos.
+7. Como usuario, quiero tener una brújula para guiarme y evitar perderme durante mis recorridos 
 
-8. Como usuario, quiero calificar los recorridos que realizo para compartir mis experiencias y recomendar a los demás las mejores rutas.
+8. Como usuario, quiero conocer la altura a la que me encuentro, para entender el nivel de dificultad del recorrido y tomar las precauciones necesarias.
 
 9. Como usuario, quiero publicar fotos de mis caminatas para documentar mis recorridos y compartir con mis seguidores mis rutas preferidas.
 
