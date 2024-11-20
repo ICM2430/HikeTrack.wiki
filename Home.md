@@ -46,6 +46,12 @@ En este apartado encontrarás toda la información relevante del proyecto **Hike
 
 # Entregables
 
+## Idea de negocio y propuesta para el proyecto
+
+Hiketrack es una aplicación social diseñada para corredores y aficionados al senderismo de todos los niveles. Esta plataforma permite a los usuarios compartir sus logros, estadísticas y rutas, creando una comunidad activa y motivadora. 
+
+HikeTrack transforma la experiencia de correr y hacer senderismo en actividades sociales, permitiendo un seguimiento en estadísticas básicas de cada recorrido y fomentando la competencia saludable y la colaboración entre sus usuarios.
+
 ## Historias de Usuario
 
 1. Como usuario, quiero ver en un mapa el recorrido que estoy realizando, para saber mi ubicación actual, la distancia que me falta por recorrer y la ruta que debo seguir para llegar a mi destino.
