@@ -76,7 +76,7 @@ HikeTrack transforma la experiencia de correr y hacer senderismo en actividades 
 
 ## Diagrama de clases inicial
 
-![](https://github.com/ICM2430/HikeTrack/blob/cc575cd4402548ea155551d339d47c2f3dd58894/wiki_images/Diagrama%20de%20Clases.jpg)
+![](https://github.com/ICM2430/HikeTrack/blob/cc575cd4402548ea155551d339d47c2f3dd58894/wiki_images/Diagrama.jpeg)
 
 ## Prototipo de la aplicación
 
